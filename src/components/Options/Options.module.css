@@ -1,0 +1,27 @@
+.section {
+  margin: 18px 0;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn,
+.btnReset {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  background: white;
+  cursor: pointer;
+}
+
+.btn:hover,
+.btnReset:hover {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.btnReset {
+  margin-left: auto;
+}

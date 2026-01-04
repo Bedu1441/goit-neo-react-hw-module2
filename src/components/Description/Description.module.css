@@ -1,0 +1,14 @@
+.section {
+  margin-bottom: 18px;
+}
+
+.title {
+  margin: 0 0 10px;
+  font-size: 28px;
+}
+
+.text {
+  margin: 0;
+  line-height: 1.5;
+  opacity: 0.85;
+}
